@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🌤️ Weather Dashboard</h1>
+                <p class="subtitle">Real-time weather information for any city</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Search Section -->
+            <section class="search-section">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-input" 
+                        placeholder="Search for a city..."
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn" class="search-btn">Search</button>
+                </div>
+                
+                <!-- Search Suggestions -->
+                <div id="suggestions" class="suggestions-list"></div>
+                
+                <!-- Unit Toggle -->
+                <div class="unit-toggle">
+                    <label for="unitToggle">Temperature Unit:</label>
+                    <button id="unitToggle" class="unit-btn">°C</button>
+                </div>
+            </section>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message"></div>
+
+            <!-- Loading Spinner -->
+            <div id="loadingSpinner" class="loading-spinner"></div>
+
+            <!-- Current Weather Section -->
+            <section id="currentWeatherSection" class="weather-section">
+                <div id="currentWeather" class="current-weather">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Forecast Section -->
+            <section id="forecastSection" class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecastContainer" class="forecast-grid">
+                    <!-- Populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Favorites Section -->
+            <section class="favorites-section">
+                <h2>Favorite Locations</h2>
+                <div id="favoritesList" class="favorites-grid">
+                    <!-- Populated by JavaScript -->
+                </div>
+                <p id="noFavorites" class="no-favorites">No favorite locations yet. Add one!</p>
+            </section>
+
+            <!-- Recent Searches -->
+            <section class="recent-section">
+                <h2>Recent Searches</h2>
+                <div id="recentList" class="recent-list">
+                    <!-- Populated by JavaScript -->
+                </div>
+                <p id="noRecent" class="no-recent">No recent searches</p>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Weather Dashboard. Data provided by OpenWeatherMap</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
